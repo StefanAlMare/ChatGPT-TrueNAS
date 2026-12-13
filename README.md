@@ -1,7 +1,23 @@
-# ChatGPT-TrueNAS
-### ChatGPT Drop · macOS client · Proprietary project
+<div align="center">
 
-**Send files once. Keep the full bytes in storage you control. Let ChatGPT read only the relevant content.**
+# ChatGPT-TrueNAS
+### ChatGPT Drop
+
+**Send once. Keep control of your data. Analyze only what matters.**
+
+[Download RC15.1 preview](https://github.com/StefanAlMare/ChatGPT-TrueNAS/releases/tag/v0.9.0-rc15.1) · [Installation](docs/INSTALLATION.md) · [Sources and evidence](docs/CLAIMS_AND_EVIDENCE.md) · [Română](README.ro.md)
+
+`Intel macOS preview` · `Read-only Reader` · `7-day retention` · `Claude in development`
+
+</div>
+
+---
+
+## One action. Your storage.
+
+Select files in Finder, choose **Send to ChatGPT Drop**, then paste the verified batch message into your AI assistant. ChatGPT is the existing workflow; Claude integration targets the same experience without changing the Quick Action or opening new ports.
+
+**December 13, 2026:** the owner reports excellent operation in tried scenarios; installed build identity and full test coverage have not yet been reconfirmed. Claude Desktop/cloud integration is in development, not a validated available feature. [Status and evidence](docs/CLAIMS_AND_EVIDENCE.md).
 
 [Română](README.ro.md) · [Why we built it](docs/ORIGIN.md) · [Route diagrams](docs/ROUTES.md) · [Set up storage](docs/SETUP.md) · [Chat/Work handover](docs/HANDOVER.md) · [History](HISTORY.md) · [Rights and security](docs/RIGHTS.md) · [Credits](docs/CREDITS.md)
 
@@ -85,7 +101,9 @@ DMG: **23,051,823 bytes** · SHA-256: `ddd457567e63320621f61475559e2434d0434918c
 
 [What changed and why](releases/v0.9.0-rc15.1.md) · [Installation](docs/INSTALLATION.md) · [Python compatibility](docs/COMPATIBILITY.md) · [Detailed status](docs/STATUS.md) · [Release identity](docs/RELEASE.md) · [Roadmap](docs/ROADMAP.md)
 
-## Free to use is not open-source
+## Free for personal use · prior consent for commercial use
+
+Source expressly published for reproducibility may be inspected, compiled and run privately for personal, non-commercial use. Commercial deployment or integration into a commercial product requires notifying the owner and obtaining explicit prior written consent. [License](LICENSE.md).
 
 **Official binaries may be used free of charge for personal, educational and other non-commercial purposes. Commercial/business use requires prior written approval**, as do repackaging, resale, redistribution, paid hosting, white-label/OEM integration and use of proprietary code in other products. The private development repository remains private. Some owner-authored Python files are readable inside the official preview DMG: viewing them does **not** grant a source-reuse license. Third-party licenses and mandatory statutory rights remain intact.
 
@@ -93,7 +111,9 @@ Publishing on GitHub **does not make the product open-source**. GitHub users can
 
 [Binding terms and permissions](LICENSE.md) · [Publishing/acceptance levels](docs/RIGHTS.md) · [Security](SECURITY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-## Project and acknowledgements
+## Project team
+
+Claude (Anthropic) will be credited for actual integrated contributions, if applicable.
 
 **Initiative, product direction and acceptance decisions:** [@StefanAlMare](https://github.com/StefanAlMare). **Technical research, drafting and development assistance:** ChatGPT (OpenAI), used as an AI assistant under the project owner's direction. This credit does not imply an OpenAI partnership, copyright transfer or endorsement. See [credits](docs/CREDITS.md).
 
