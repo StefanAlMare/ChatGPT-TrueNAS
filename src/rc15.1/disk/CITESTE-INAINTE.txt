@@ -1,0 +1,22 @@
+ChatGPT Drop 0.9.0-rc15.1 — UPDATE / KEYCHAIN FIX — PREVIEW
+
+Candidat distinct pentru Mac Intel x86_64, minimum declarat macOS 15.
+Necesita CPython standard 3.14 extern: MacPorts, python.org sau Homebrew.
+Nu necesita Homebrew si nu modifica Python-ul sistemului.
+Suportul MacPorts a fost verificat nativ. Celelalte distributii necesita
+in continuare testare pe calculatoare reale.
+
+Reparatii: contul SMB este citit din config.json pentru Keychain; nu se
+creeaza automat un credential alternativ user. Update-ul verifica parola
+configurata inainte sa opreasca aplicatia existenta. Pornirea se confirma
+prin sesiune noua, procesele GUI/helper/Python si raspuns proaspat al motorului.
+Backupurile si jurnalele sunt pastrate. Transferurile SMB/Tailscale neschimbate.
+
+Aplicatia, installerul si DMG-ul trebuie sa aiba notarizarea Apple Accepted,
+tichetele capsate si Gatekeeper acceptat; consultati handoverul livrat separat.
+
+Candidatul a trecut teste izolate native. Nu s-a efectuat Update pe aplicatia
+functionala a utilizatorului. Instalarea administrativa completa, rebootul
+si transferul complet cu acest candidat raman de validat.
+Pe instalare noua fara profil/credential, installerul raporteaza configurare
+necesara; aceasta stare nu inseamna motor verificat.

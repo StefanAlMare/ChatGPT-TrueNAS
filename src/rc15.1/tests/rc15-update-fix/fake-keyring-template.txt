@@ -1,0 +1,7 @@
+import json,os
+from pathlib import Path
+def get_password(service,account):
+    assert service == "ChatGPT Drop TrueNAS SMB"
+    home=Path(os.environ['HOME'])
+    with (home/'keychain-queries.jsonl').open('a') as f:f.write(json.dumps({'account':account})+'\n')
+    return json.loads((home/'fake-keychain.json').read_text()).get(account)

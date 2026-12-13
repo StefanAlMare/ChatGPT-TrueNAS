@@ -1,0 +1,379 @@
+[
+  {
+    "file": "annotated_types-0.8.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "annotated_types-0.8.0.dist-info/licenses/LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+    },
+    "name": "annotated-types",
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+    "url": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+    "version": "0.8.0"
+  },
+  {
+    "file": "anyio-4.15.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "anyio-4.15.0.dist-info/licenses/LICENSE": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+    },
+    "name": "anyio",
+    "sha256": "7ecd9937369ffce8bba0b5ccb9b3a9507b101b0ed50256aecfbab27e6c2acb99",
+    "url": "https://pypi.org/pypi/anyio/4.15.0/json",
+    "version": "4.15.0"
+  },
+  {
+    "file": "attrs-26.1.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "attrs-26.1.0.dist-info/licenses/LICENSE": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+    },
+    "name": "attrs",
+    "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "url": "https://pypi.org/pypi/attrs/26.1.0/json",
+    "version": "26.1.0"
+  },
+  {
+    "file": "certifi-2026.7.22-py3-none-any.whl",
+    "license": "MPL-2.0",
+    "license_files": {
+      "certifi-2026.7.22.dist-info/licenses/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+    },
+    "name": "certifi",
+    "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775",
+    "url": "https://pypi.org/pypi/certifi/2026.7.22/json",
+    "version": "2026.7.22"
+  },
+  {
+    "file": "cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "license": "MIT-0",
+    "license_files": {
+      "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+    },
+    "name": "cffi",
+    "sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+    "url": "https://pypi.org/pypi/cffi/2.1.1/json",
+    "version": "2.1.1"
+  },
+  {
+    "file": "click-8.5.0-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "click-8.5.0.dist-info/licenses/LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+    },
+    "name": "click",
+    "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+    "url": "https://pypi.org/pypi/click/8.5.0/json",
+    "version": "8.5.0"
+  },
+  {
+    "file": "cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "license_files": {
+      "cryptography-50.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+      "cryptography-50.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+      "cryptography-50.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+    },
+    "name": "cryptography",
+    "sha256": "51afcfceb15597cf2635068e4ac9a56b2abde622edde17f37d85fd7b5306497a",
+    "url": "https://pypi.org/pypi/cryptography/50.0.1/json",
+    "version": "50.0.1"
+  },
+  {
+    "file": "h11-0.16.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "h11-0.16.0.dist-info/licenses/LICENSE.txt": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+    },
+    "name": "h11",
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "url": "https://pypi.org/pypi/h11/0.16.0/json",
+    "version": "0.16.0"
+  },
+  {
+    "file": "httpcore-1.0.9-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "httpcore-1.0.9.dist-info/licenses/LICENSE.md": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+    },
+    "name": "httpcore",
+    "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+    "url": "https://pypi.org/pypi/httpcore/1.0.9/json",
+    "version": "1.0.9"
+  },
+  {
+    "file": "httpx-0.28.1-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "httpx-0.28.1.dist-info/licenses/LICENSE.md": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+    },
+    "name": "httpx",
+    "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+    "url": "https://pypi.org/pypi/httpx/0.28.1/json",
+    "version": "0.28.1"
+  },
+  {
+    "file": "httpx_sse-0.4.3-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "httpx_sse-0.4.3.dist-info/licenses/LICENSE": "beec67e4ee83a7af26f242bed9987aa863d6d2dfb776106aa2360c4187f31901"
+    },
+    "name": "httpx-sse",
+    "sha256": "0ac1c9fe3c0afad2e0ebb25a934a59f4c7823b60792691f779fad2c5568830fc",
+    "url": "https://pypi.org/pypi/httpx-sse/0.4.3/json",
+    "version": "0.4.3"
+  },
+  {
+    "file": "idna-3.19-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "idna-3.19.dist-info/licenses/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+    },
+    "name": "idna",
+    "sha256": "815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4",
+    "url": "https://pypi.org/pypi/idna/3.19/json",
+    "version": "3.19"
+  },
+  {
+    "file": "jsonschema-4.26.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "jsonschema-4.26.0.dist-info/licenses/COPYING": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+    },
+    "name": "jsonschema",
+    "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "url": "https://pypi.org/pypi/jsonschema/4.26.0/json",
+    "version": "4.26.0"
+  },
+  {
+    "file": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+    },
+    "name": "jsonschema-specifications",
+    "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "url": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json",
+    "version": "2025.9.1"
+  },
+  {
+    "file": "mcp-1.29.1-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "mcp-1.29.1.dist-info/licenses/LICENSE": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+    },
+    "name": "mcp",
+    "sha256": "b6310eeb59153300c4ab8b9aec4c52f4819a2d6a8e429eb43d908bed7c783648",
+    "url": "https://pypi.org/pypi/mcp/1.29.1/json",
+    "version": "1.29.1"
+  },
+  {
+    "file": "pip-26.2.1-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "pip-26.2.1.dist-info/licenses/AUTHORS.txt": "4eb1fb1705e2def898e81bcba19c3aac80620d27ba3569d6a6df7b4629d1b5c2",
+      "pip-26.2.1.dist-info/licenses/LICENSE.txt": "634300a669d49aeae65b12c6c48c924c51a4cdf3d1ff086dc3456dc8bcaa2104",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/certifi/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/distro/LICENSE": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/msgpack/COPYING": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pygments/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE": "1b22b049b5267d6dfc23a67bf4a84d8ec04b9fdfb1a51d360e42b4342c8b4154",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/requests/LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/rich/LICENSE": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/truststore/LICENSE": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca",
+      "pip-26.2.1.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+      "pip/_vendor/cachecontrol/LICENSE.txt": "86eeee87be2a43f3ff1f56496f451f69243926f025fedbb033666c304c4c161b",
+      "pip/_vendor/certifi/LICENSE": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+      "pip/_vendor/distlib/LICENSE.txt": "808e10c8a6ab8deb149ff9b3fb19f447a808094606d712a9ca57fead3552599d",
+      "pip/_vendor/distro/LICENSE": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+      "pip/_vendor/idna/LICENSE.md": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+      "pip/_vendor/msgpack/COPYING": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427",
+      "pip/_vendor/packaging/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+      "pip/_vendor/packaging/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "pip/_vendor/packaging/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+      "pip/_vendor/packaging/licenses/__init__.py": "fc9c745d1883ff9f296a5b169f22eb2ee879f59a4608f20f5cb29d668f4e26f4",
+      "pip/_vendor/packaging/licenses/_spdx.py": "596ec35e2ca0ebcba9fd8343ff0a51625af548786257815f24b41f7e08613314",
+      "pip/_vendor/pkg_resources/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+      "pip/_vendor/platformdirs/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+      "pip/_vendor/pygments/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+      "pip/_vendor/pyproject_hooks/LICENSE": "1b22b049b5267d6dfc23a67bf4a84d8ec04b9fdfb1a51d360e42b4342c8b4154",
+      "pip/_vendor/requests/LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+      "pip/_vendor/resolvelib/LICENSE": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d",
+      "pip/_vendor/rich/LICENSE": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15",
+      "pip/_vendor/tomli/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+      "pip/_vendor/tomli_w/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+      "pip/_vendor/truststore/LICENSE": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca",
+      "pip/_vendor/urllib3/LICENSE.txt": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+    },
+    "name": "pip",
+    "sha256": "71138adf1f4ca900cdb7d289c21b7494329f2332b6d85f0e1c42108c0384ed3e",
+    "url": "https://pypi.org/pypi/pip/26.2.1/json",
+    "version": "26.2.1"
+  },
+  {
+    "file": "pycparser-3.0-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "pycparser-3.0.dist-info/licenses/LICENSE": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+    },
+    "name": "pycparser",
+    "sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+    "url": "https://pypi.org/pypi/pycparser/3.0/json",
+    "version": "3.0"
+  },
+  {
+    "file": "pydantic-2.13.5-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "pydantic-2.13.5.dist-info/licenses/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+    },
+    "name": "pydantic",
+    "sha256": "346a034f080da3755d8e9cb5e00e8b07de1d39e4f6e2c87d8ab7cafa0b269a73",
+    "url": "https://pypi.org/pypi/pydantic/2.13.5/json",
+    "version": "2.13.5"
+  },
+  {
+    "file": "pydantic_core-2.46.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "license": "MIT",
+    "license_files": {
+      "pydantic_core-2.46.5.dist-info/licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+    },
+    "name": "pydantic_core",
+    "sha256": "6f7b393a8b3da82f5c1fc0751e6d01ac6c55b93c18226a60bdfba4a724efafd1",
+    "url": "https://pypi.org/pypi/pydantic_core/2.46.5/json",
+    "version": "2.46.5"
+  },
+  {
+    "file": "pydantic_settings-2.15.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "pydantic_settings-2.15.0.dist-info/licenses/LICENSE": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998"
+    },
+    "name": "pydantic-settings",
+    "sha256": "0ba092c291c94baceb5eff768aa0d56400a457585bc0175925a5a5510303da42",
+    "url": "https://pypi.org/pypi/pydantic-settings/2.15.0/json",
+    "version": "2.15.0"
+  },
+  {
+    "file": "pyjwt-2.13.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "pyjwt-2.13.0.dist-info/licenses/AUTHORS.rst": "925ce43461029eedbf558ec0b7cf7fc4b045def5120ebb97937c70814071cf07",
+      "pyjwt-2.13.0.dist-info/licenses/LICENSE": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+    },
+    "name": "PyJWT",
+    "sha256": "66adcc2aff09b3f1bbd95fc1e1577df8ac8723c978552fd43304c8a290ac5728",
+    "url": "https://pypi.org/pypi/PyJWT/2.13.0/json",
+    "version": "2.13.0"
+  },
+  {
+    "file": "python_dotenv-1.2.3-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "python_dotenv-1.2.3.dist-info/licenses/LICENSE": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+    },
+    "name": "python-dotenv",
+    "sha256": "904552145e8bfed22162c09dab1c2b9b54fefa7b23ba780f4f26ca0316b0f0d9",
+    "url": "https://pypi.org/pypi/python-dotenv/1.2.3/json",
+    "version": "1.2.3"
+  },
+  {
+    "file": "python_multipart-0.0.32-py3-none-any.whl",
+    "license": "Apache-2.0",
+    "license_files": {
+      "python_multipart-0.0.32.dist-info/licenses/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "name": "python-multipart",
+    "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23",
+    "url": "https://pypi.org/pypi/python-multipart/0.0.32/json",
+    "version": "0.0.32"
+  },
+  {
+    "file": "referencing-0.37.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "referencing-0.37.0.dist-info/licenses/COPYING": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+    },
+    "name": "referencing",
+    "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "url": "https://pypi.org/pypi/referencing/0.37.0/json",
+    "version": "0.37.0"
+  },
+  {
+    "file": "rpds_py-2026.6.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "license": "MIT",
+    "license_files": {
+      "rpds_py-2026.6.3.dist-info/licenses/LICENSE": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909"
+    },
+    "name": "rpds-py",
+    "sha256": "acac386b453c2516111b50985d60ce46e7fadb5ea71ae7b25f4c946935bf27cf",
+    "url": "https://pypi.org/pypi/rpds-py/2026.6.3/json",
+    "version": "2026.6.3"
+  },
+  {
+    "file": "sse_starlette-3.4.10-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "sse_starlette-3.4.10.dist-info/licenses/AUTHORS": "c2ff63d2ecf128bbda8ab1b2016830a5da124202fbb97168685bb9946aed3f1a",
+      "sse_starlette-3.4.10.dist-info/licenses/LICENSE": "80af6bfccbebd2c14d4aab96695cab9950e177190cc80f5ef819e99996883e8e"
+    },
+    "name": "sse-starlette",
+    "sha256": "710f5f5b0527409903a22a91699db02f76f4c2eb9204e882e4ee7cada76bdf75",
+    "url": "https://pypi.org/pypi/sse-starlette/3.4.10/json",
+    "version": "3.4.10"
+  },
+  {
+    "file": "starlette-1.6.0-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "starlette-1.6.0.dist-info/licenses/LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+    },
+    "name": "starlette",
+    "sha256": "a86dd39d14bb45f85a3d18525215a9ef0cfd1f192ac793220e72598c90335f0c",
+    "url": "https://pypi.org/pypi/starlette/1.6.0/json",
+    "version": "1.6.0"
+  },
+  {
+    "file": "typing_extensions-4.16.0-py3-none-any.whl",
+    "license": "PSF-2.0",
+    "license_files": {
+      "typing_extensions-4.16.0.dist-info/licenses/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+    },
+    "name": "typing_extensions",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "url": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+    "version": "4.16.0"
+  },
+  {
+    "file": "typing_inspection-0.4.4-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": {
+      "typing_inspection-0.4.4.dist-info/licenses/LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+    },
+    "name": "typing-inspection",
+    "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+    "url": "https://pypi.org/pypi/typing-inspection/0.4.4/json",
+    "version": "0.4.4"
+  },
+  {
+    "file": "uvicorn-0.52.4-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": {
+      "uvicorn-0.52.4.dist-info/licenses/LICENSE.md": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+    },
+    "name": "uvicorn",
+    "sha256": "f86e41a149d7d05a9969337e3946a9c171c06a5d42680896daaba624aeac8da1",
+    "url": "https://pypi.org/pypi/uvicorn/0.52.4/json",
+    "version": "0.52.4"
+  }
+]

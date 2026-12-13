@@ -1,0 +1,206 @@
+[
+  {
+    "file": "cffi-2.1.1-cp314-cp314-macosx_10_15_x86_64.whl",
+    "license": "MIT-0",
+    "license_files": [
+      {
+        "member": "cffi-2.1.1.dist-info/licenses/LICENSE",
+        "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      }
+    ],
+    "name": "cffi",
+    "payload_sha256": "688514f84ed5ab1db7674007e008e5583b3703d551396dc757039cc271a234a7",
+    "signed_native_members": true,
+    "source_url": "https://pypi.org/pypi/cffi/2.1.1/json",
+    "upstream_sha256": "d28630f5854ab07ab1fd4aba756de52326c82e6be15d414b12793f1975048b54",
+    "version": "2.1.1"
+  },
+  {
+    "file": "cryptography-48.0.1-cp311-abi3-macosx_10_9_universal2.whl",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "license_files": [
+      {
+        "member": "cryptography-48.0.1.dist-info/licenses/LICENSE",
+        "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+      },
+      {
+        "member": "cryptography-48.0.1.dist-info/licenses/LICENSE.APACHE",
+        "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+      },
+      {
+        "member": "cryptography-48.0.1.dist-info/licenses/LICENSE.BSD",
+        "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      }
+    ],
+    "name": "cryptography",
+    "payload_sha256": "019743ffce95a8789a0188971782b1dce50df3be0de908df76259dbf62c76188",
+    "signed_native_members": true,
+    "source_url": "https://pypi.org/pypi/cryptography/48.0.1/json",
+    "upstream_sha256": "3e4a1a3232eef2e6c732827d5722db29a0cc8b27af2a4d865b094cf954be9ca1",
+    "version": "48.0.1"
+  },
+  {
+    "file": "jaraco.classes-3.4.0-py3-none-any.whl",
+    "license": "see wheel notice",
+    "license_files": [
+      {
+        "member": "jaraco.classes-3.4.0.dist-info/LICENSE",
+        "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+      }
+    ],
+    "name": "jaraco.classes",
+    "payload_sha256": "f662826b6bed8cace05e7ff873ce0f9283b5c924470fe664fff1c2f00f581790",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/jaraco.classes/3.4.0/json",
+    "upstream_sha256": "f662826b6bed8cace05e7ff873ce0f9283b5c924470fe664fff1c2f00f581790",
+    "version": "3.4.0"
+  },
+  {
+    "file": "jaraco_context-6.1.2-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "jaraco_context-6.1.2.dist-info/licenses/LICENSE",
+        "sha256": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683"
+      }
+    ],
+    "name": "jaraco.context",
+    "payload_sha256": "bf8150b79a2d5d91ae48629d8b427a8f7ba0e1097dd6202a9059f29a36379535",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/jaraco.context/6.1.2/json",
+    "upstream_sha256": "bf8150b79a2d5d91ae48629d8b427a8f7ba0e1097dd6202a9059f29a36379535",
+    "version": "6.1.2"
+  },
+  {
+    "file": "jaraco_functools-4.6.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "jaraco_functools-4.6.0.dist-info/licenses/LICENSE",
+        "sha256": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683"
+      }
+    ],
+    "name": "jaraco.functools",
+    "payload_sha256": "99e3dc0060c5cbe8fcd1cdb36258e2a65ca40f1566b2033b12abb1bb44dd3c30",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/jaraco.functools/4.6.0/json",
+    "upstream_sha256": "99e3dc0060c5cbe8fcd1cdb36258e2a65ca40f1566b2033b12abb1bb44dd3c30",
+    "version": "4.6.0"
+  },
+  {
+    "file": "keyring-25.7.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "keyring-25.7.0.dist-info/licenses/LICENSE",
+        "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+      }
+    ],
+    "name": "keyring",
+    "payload_sha256": "be4a0b195f149690c166e850609a477c532ddbfbaed96a404d4e43f8d5e2689f",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/keyring/25.7.0/json",
+    "upstream_sha256": "be4a0b195f149690c166e850609a477c532ddbfbaed96a404d4e43f8d5e2689f",
+    "version": "25.7.0"
+  },
+  {
+    "file": "more_itertools-11.1.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "more_itertools-11.1.0.dist-info/licenses/LICENSE",
+        "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+      }
+    ],
+    "name": "more-itertools",
+    "payload_sha256": "4b65538ae22f6fed0ce4874efd317463a7489796a0939fa66824dd542125a192",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/more-itertools/11.1.0/json",
+    "upstream_sha256": "4b65538ae22f6fed0ce4874efd317463a7489796a0939fa66824dd542125a192",
+    "version": "11.1.0"
+  },
+  {
+    "file": "platformdirs-4.11.8-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "platformdirs-4.11.8.dist-info/licenses/LICENSE",
+        "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+      }
+    ],
+    "name": "platformdirs",
+    "payload_sha256": "52f2f181bbfde907966932cc8312d967d02976422d66d537ea16092b8e291081",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/platformdirs/4.11.8/json",
+    "upstream_sha256": "52f2f181bbfde907966932cc8312d967d02976422d66d537ea16092b8e291081",
+    "version": "4.11.8"
+  },
+  {
+    "file": "pycparser-3.0-py3-none-any.whl",
+    "license": "BSD-3-Clause",
+    "license_files": [
+      {
+        "member": "pycparser-3.0.dist-info/licenses/LICENSE",
+        "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+      }
+    ],
+    "name": "pycparser",
+    "payload_sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/pycparser/3.0/json",
+    "upstream_sha256": "b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992",
+    "version": "3.0"
+  },
+  {
+    "file": "pyperclip-1.11.0-py3-none-any.whl",
+    "license": "BSD",
+    "license_files": [
+      {
+        "member": "pyperclip-1.11.0.dist-info/licenses/AUTHORS.txt",
+        "sha256": "df4ed864ae3275816030fadb3c89a3b72a30de0973325f8faea5414bdd8e6ceb"
+      },
+      {
+        "member": "pyperclip-1.11.0.dist-info/licenses/LICENSE.txt",
+        "sha256": "a72b0acc9389e4c17ced890ef1b03455e04978d39e25636099b93efb76b74ead"
+      }
+    ],
+    "name": "pyperclip",
+    "payload_sha256": "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/pyperclip/1.11.0/json",
+    "upstream_sha256": "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273",
+    "version": "1.11.0"
+  },
+  {
+    "file": "pyspnego-0.12.2-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "pyspnego-0.12.2.dist-info/licenses/LICENSE",
+        "sha256": "286517c93031c343f809f64b38563a783614b762e1367242af6cdd4107335471"
+      }
+    ],
+    "name": "pyspnego",
+    "payload_sha256": "04e7c9260ced15197b3f42b891ffa30fa98c37bb09372c5c2bf927bcdfe30b53",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/pyspnego/0.12.2/json",
+    "upstream_sha256": "04e7c9260ced15197b3f42b891ffa30fa98c37bb09372c5c2bf927bcdfe30b53",
+    "version": "0.12.2"
+  },
+  {
+    "file": "smbprotocol-1.17.0-py3-none-any.whl",
+    "license": "MIT",
+    "license_files": [
+      {
+        "member": "smbprotocol-1.17.0.dist-info/licenses/LICENSE",
+        "sha256": "4c3c550abc2b04c507ed0d641dd7e524eaff5bd06c7862af957301836d496d15"
+      }
+    ],
+    "name": "smbprotocol",
+    "payload_sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+    "signed_native_members": false,
+    "source_url": "https://pypi.org/pypi/smbprotocol/1.17.0/json",
+    "upstream_sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+    "version": "1.17.0"
+  }
+]

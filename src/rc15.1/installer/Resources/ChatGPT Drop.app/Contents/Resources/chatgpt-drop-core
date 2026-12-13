@@ -1,0 +1,29 @@
+#!/bin/zsh
+set -euo pipefail
+setopt extendedglob
+RUNTIME="$HOME/Library/Application Support/chatgpt-drop/runtime"
+PY="$RUNTIME/venv/bin/python"
+SRC="$RUNTIME/core_launcher.py"
+LOGDIR="$HOME/Library/Logs/chatgpt-drop"
+TOKEN="${CHATGPT_DROP_STARTUP_TOKEN:-}"
+if [[ "${1:-}" == run && "$TOKEN" != [A-Fa-f0-9]##-[A-Fa-f0-9]##-[A-Fa-f0-9]##-[A-Fa-f0-9]##-[A-Fa-f0-9]## ]]; then
+  print -u2 'CORE_START_FAILED=STARTUP_TOKEN_MISSING'; exit 78
+fi
+LOG="$LOGDIR/runtime-stdio.log"
+if [[ "${1:-}" == run ]]; then
+  LOGDIR="$HOME/Library/Application Support/chatgpt-drop/startup/$TOKEN"
+  /bin/mkdir -p "$LOGDIR"
+  /bin/chmod 0700 "$LOGDIR"
+  LOG="$LOGDIR/runtime-stdio.log"
+fi
+/bin/mkdir -p "$LOGDIR"
+echo "$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ') WRAPPER_START command=${1:-none} pid=$$" >> "$LOG"
+if [[ ! -x "$PY" ]]; then
+  echo "$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ') RUNTIME_PYTHON_MISSING=$PY" >> "$LOG"
+  exit 78
+fi
+if [[ ! -f "$SRC" ]]; then
+  echo "$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ') RUNTIME_SOURCE_MISSING=$SRC" >> "$LOG"
+  exit 78
+fi
+exec "$PY" "$SRC" "$@" >> "$LOG" 2>&1

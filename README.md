@@ -17,7 +17,9 @@
 
 Select files in Finder, choose **Send to ChatGPT Drop**, then paste the verified batch message into your AI assistant. ChatGPT is the existing workflow; Claude integration targets the same experience without changing the Quick Action or opening new ports.
 
-**December 13, 2026:** the owner reports excellent operation in tried scenarios; the installed app, runtime components and Finder workflow were identified as RC15.1 build 16 during the native recovery audit. An unsigned source build and independent restore were demonstrated privately; full native acceptance and public source publication remain open. Claude Desktop/cloud integration is in development, not a validated available feature. [Status and evidence](docs/CLAIMS_AND_EVIDENCE.md).
+**14 December 2026** · [Build RC15.1 from the recovered source](src/rc15.1/README.md) · [SHA-256 manifest](src/rc15.1/SHA256SUMS) · [Tests and limits](src/rc15.1/EVIDENCE.md)
+
+The owner reports good results in the scenarios tried on Intel macOS. The installed app, runtime and Finder action matched preview build 16. The published sources support a local unsigned build. The notarized October download is unchanged. Full native acceptance and Claude Desktop/cloud integration remain open.
 
 [Română](README.ro.md) · [Why we built it](docs/ORIGIN.md) · [Route diagrams](docs/ROUTES.md) · [Set up storage](docs/SETUP.md) · [Chat/Work handover](docs/HANDOVER.md) · [History](HISTORY.md) · [Rights and security](docs/RIGHTS.md) · [Credits](docs/CREDITS.md)
 
@@ -25,7 +27,7 @@ Select files in Finder, choose **Send to ChatGPT Drop**, then paste the verified
 
 **[Download RC15.1 — Update & Keychain Fix, notarized preview →](https://github.com/StefanAlMare/ChatGPT-TrueNAS/releases/tag/v0.9.0-rc15.1)** — Intel macOS, privacy-sanitized, proprietary non-commercial preview.
 
-**ChatGPT-TrueNAS** is the public documentation and distribution project. **ChatGPT Drop** is the Apple/macOS application's current name. This is an independent project, not an official OpenAI, Apple, GitHub, Tailscale or iXsystems product.
+**ChatGPT-TrueNAS** hosts the documentation, reproducibility sources and downloads for **ChatGPT Drop**, the macOS app. The project is independent of OpenAI, Apple, GitHub, Tailscale and iXsystems.
 
 ## Universal Installer (design phase)
 
@@ -47,7 +49,7 @@ We examined existing file-drop/cloud integrations and attempted ways to read NAS
 | **2. Read in Chat/Work** | Read-only TrueNAS Reader through an authorized MCP connector; ZIP member/chunk inspection at source | Configured Google Drive `ChatGPT Project Bridge` mirror, direct category/date/batch traversal; full object transfer only as last resort |
 | **3. Clean up** | Batch UTC timestamp + 168 hours → TrueNAS scheduled cleaner | TrueNAS Cloud Sync `PUSH + SYNC` propagates deletions to Drive; retain permanent backups **outside** the expiring batch tree |
 
-**Tailscale solves the Mac → NAS transport**, not the cloud ChatGPT → NAS reading problem. A green **READY** status proves the batch was transferred and verified; it does **not** prove that the current Chat or Work session can read it.
+**Tailscale connects the Mac to the NAS.** Reader or Drive access depends on the current session. In [RC15.1](src/rc15.1/installer/Resources/runtime/chatgpt_drop.py), the app checks destination size after renaming the temporary file. It checks SHA-256 by default, but a configuration option can disable that check. READY reflects the checks enabled for that batch. The diagram shows the default settings.
 
 ### Data-flow map
 
@@ -75,7 +77,7 @@ The three independently configured layers are **upload, content reading, and ret
 ## How to use the reference macOS workflow
 
 1. Select files in Finder → **Quick Actions → Send to ChatGPT Drop**. Original files stay in place.
-2. The app freezes a batch, copies to its private queue, uploads through the chosen private SMB path, uses temporary names, and validates destination **BYTES + SHA-256**. An incomplete transfer retains state for retry.
+2. The app freezes the queued files as one batch. It uploads through the selected SMB route and verifies the final destination using the configured checks. An interrupted upload keeps the batch journal for retry.
 3. On success, it places **BATCH + PATH + BYTES + SHA256** in the clipboard.
 4. Paste the message into Chat or Work **with Reader/MCP or Drive access enabled**. Prefer listing and reading source members/parts; do not copy a complete large ZIP into the conversation when source inspection works.
 5. The server can automatically remove managed batches after **seven days**, independently from the Mac application.
@@ -90,11 +92,11 @@ The three independently configured layers are **upload, content reading, and ret
 | --- | --- |
 | **Newest prerelease** | **[ChatGPT Drop 0.9.0-rc15.1 — Update & Keychain Fix](https://github.com/StefanAlMare/ChatGPT-TrueNAS/releases/tag/v0.9.0-rc15.1)**, build 16, Intel x86_64 |
 | **Signing and notarization** | Developer ID; Apple **Accepted** for app, installer and DMG; tickets stapled and validated; Gatekeeper accepts all three |
-| **Repair tests** | **20 isolated cases PASS:** 10 startup, 8 installation/rollback, 2 stale-evidence cases; fixture Keychain backend, no real SMB password |
-| **Python** | No Homebrew dependency; external standard **CPython 3.14** required. MacPorts **3.14.8 tested natively**; official Python/Homebrew discovery retained, without fresh native tests of those distributions |
+| **Repair tests** | [October records](releases/v0.9.0-rc15.1-validation.json) cover 10 startup, 8 installation and rollback, and 2 stale-evidence cases. The lifecycle fixture used an earlier launcher. |
+| **Python** | External standard **CPython 3.14**. MacPorts 3.14.8 and 3.14.10 tested natively. [Discovery](src/rc15.1/installer/Resources/python-discovery.zsh) supports python.org and Homebrew paths. Neither distribution has full native acceptance. |
 | **Still to validate** | Clean signed installation/rollback, final launcher lifecycle, full real transfer, pre-promotion integrity verification, python.org/Homebrew, macOS 15 and other computers |
 | **Existing installation** | RC15.1 build 16 identified on Intel macOS; native signatures verified and 859 protected file/link entries unchanged during recovery |
-| **Source recovery** | Native unsigned builds reproduced 34 files identically; public source import pending. Signed DMG is not reproduced bit-for-bit |
+| **[RC15.1 source](src/rc15.1/)** | The original recovery reproduced 34 unsigned files twice. The public export removes identifying metadata. [Build](src/rc15.1/build.py) · [Dependencies](src/rc15.1/dependencies/) · [Offline tests](src/rc15.1/tests/offline.py). Signed DMG byte parity remains unverified. |
 | **TrueNAS Reader and retention** | Read-only observation confirmed active 168-hour cleaner and scheduled PUSH/SYNC; live expiry propagation not newly tested |
 | **Other platforms and destinations** | Apple Silicon, Windows/Linux and generic NAS unvalidated; local/external backends and universal wizard unimplemented |
 

@@ -17,7 +17,9 @@
 
 Selectezi fișierele în Finder, alegi **Send to ChatGPT Drop**, apoi lipești mesajul verificat în asistentul AI. ChatGPT este fluxul existent; integrarea Claude urmărește aceeași experiență, fără modificarea acțiunii rapide sau deschiderea de porturi noi.
 
-**13 decembrie 2026:** titularul raportează funcționare foarte bună în scenariile încercate; aplicația, componentele runtime și acțiunea Finder au fost identificate nativ ca RC15.1 build 16. Compilarea nesemnată și restaurarea independentă au fost demonstrate în privat; acceptanța completă și publicarea surselor rămân deschise. Integrarea Claude Desktop/cloud este în dezvoltare, nu disponibilă ca funcție validată. [Stadiu și dovezi](docs/CLAIMS_AND_EVIDENCE.md).
+**14 decembrie 2026** · [Compilează RC15.1 din sursele recuperate](src/rc15.1/README.md) · [Manifest SHA-256](src/rc15.1/SHA256SUMS) · [Teste și limite](src/rc15.1/EVIDENCE.md)
+
+Proprietarul raportează rezultate bune în scenariile încercate pe Mac Intel. Aplicația instalată, mediul Python și acțiunea Finder corespund buildului 16. Sursele publicate permit compilarea locală nesemnată. Installerul notarizat din octombrie rămâne neschimbat. Validarea completă pe calculatoare reale și integrarea Claude sunt în curs.
 
 [English](README.md) · [De ce a apărut](docs/ORIGIN.md) · [Schemele traseelor](docs/ROUTES.md) · [Configurare](docs/SETUP.md) · [Handover Chat/Work](docs/HANDOVER.md) · [Istoric](HISTORY.md) · [Drepturi și securitate](docs/RIGHTS.md) · [Credite](docs/CREDITS.md)
 
@@ -31,7 +33,7 @@ Selectezi fișierele în Finder, alegi **Send to ChatGPT Drop**, apoi lipești m
 
 Fluxul începe cu aplicația oficială ChatGPT pe calculator și continuă cu ChatGPT Drop, alegerea stocării, Reader read-only, autorizarea conectorului, teste cap-coadă și retenție sigură. **Documentele definesc produsul de construit, nu pretind că installerul generalist este deja implementat în RC15.1.**
 
-**ChatGPT-TrueNAS** este proiectul public de documentație și distribuție. **ChatGPT Drop** este denumirea actuală a aplicației pentru Apple/macOS. Proiect independent, neafiliat oficial OpenAI, Apple, GitHub, Tailscale sau iXsystems.
+**ChatGPT-TrueNAS** găzduiește documentația, sursele pentru reproducere și descărcările aplicației macOS **ChatGPT Drop**. Proiectul este independent de OpenAI, Apple, GitHub, Tailscale și iXsystems.
 
 ## De ce l-am creat
 
@@ -47,7 +49,7 @@ Am explorat aplicații existente de tip drop/cloud și transporturi spre ChatGPT
 | **2. Stocare → Chat/Work** | TrueNAS Reader exclusiv citire, prin MCP autorizat; analiză ZIP pe membri/fragmente | Oglindă Google Drive `ChatGPT Project Bridge`, traversare directă categorie/dată/batch; transfer integral doar în ultimă instanță |
 | **3. Ștergere după 7 zile** | ID batch UTC + 168 ore → curățare automată TrueNAS | Cloud Sync `PUSH + SYNC` propagă ștergerile în Drive; backupurile permanente se păstrează în afara arborelui temporar |
 
-**Tailscale rezolvă transportul Mac → NAS**, nu îi oferă singur lui ChatGPT acces la SMB. **READY/verde** înseamnă doar că întregul lot a fost transferat și verificat, nu că ChatGPT l-a citit.
+**Tailscale conectează Mac-ul la NAS.** Accesul prin Reader sau Drive depinde de sesiunea curentă. În [RC15.1](src/rc15.1/installer/Resources/runtime/chatgpt_drop.py), aplicația verifică dimensiunea la destinație după redenumirea fișierului temporar. Verificarea SHA-256 este activă implicit, dar configurația o poate dezactiva. READY reflectă verificările active pentru lotul respectiv. Schema prezintă setările implicite.
 
 ### Schema fluxului de date
 
@@ -75,7 +77,7 @@ Cele trei niveluri configurate independent sunt **transferul, citirea și reten�
 ## Cum se folosește
 
 1. Selectezi fișiere în Finder → **Quick Actions → Send to ChatGPT Drop**; originalele rămân pe loc.
-2. Aplicația stabilește lotul, transferă prin SMB privat și verifică fiecare fișier la destinație prin **BYTES + SHA-256**. Întreruperile păstrează jurnalul și copiile de lucru pentru reluare.
+2. Aplicația fixează conținutul lotului, transferă prin SMB și aplică verificările configurate asupra fișierelor definitive. La întreruperea transferului păstrează jurnalul pentru reluare.
 3. La succes, pune în clipboard **BATCH + PATH + BYTES + SHA256**.
 4. Lipești mesajul într-un Chat sau Work unde Reader/MCP ori Drive este conectat. Asistentul trebuie să citească membrii sau fragmentele relevante direct la sursă, nu să descarce implicit arhive întregi.
 5. TrueNAS poate elimina automat batch-urile gestionate după **7 zile**, independent de aplicația de pe Mac.
@@ -90,11 +92,11 @@ Cele trei niveluri configurate independent sunt **transferul, citirea și reten�
 | --- | --- |
 | **Cel mai nou pre-release** | **[ChatGPT Drop 0.9.0-rc15.1 — Update & Keychain Fix](https://github.com/StefanAlMare/ChatGPT-TrueNAS/releases/tag/v0.9.0-rc15.1)**, build 16, Intel x86_64 |
 | **Semnare și notarizare** | Developer ID; Apple **Accepted** pentru aplicație, installer și DMG; ticket-uri atașate și validate; Gatekeeper acceptă toate trei |
-| **Teste de reparație** | **20 cazuri izolate PASS:** 10 de pornire, 8 de instalare/rollback, 2 pentru dovezi vechi; Keychain simulat, fără parola SMB reală |
-| **Python** | Fără dependență de Homebrew; CPython standard **3.14 extern** necesar. MacPorts **3.14.8 testat nativ**; detectarea Python oficial/Homebrew păstrată, fără teste native noi pe acestea |
+| **Teste de reparație** | [Rezultatele din octombrie](releases/v0.9.0-rc15.1-validation.json) acoperă 10 cazuri de pornire, 8 de instalare și revenire și 2 de respingere a dovezilor vechi. Testele de instalare au folosit un lansator anterior. |
+| **Python** | Este necesar **CPython 3.14** standard, instalat separat. MacPorts 3.14.8 și 3.14.10 au fost testate nativ. [Detectarea](src/rc15.1/installer/Resources/python-discovery.zsh) include python.org și Homebrew. Validarea pe aceste distribuții rămâne deschisă. |
 | **Ce rămâne de verificat** | Instalare semnată separată și rollback, lifecycle pe launcherul final, transfer real complet, integritate înaintea promovării, python.org/Homebrew, macOS 15 și alte calculatoare |
 | **Instalația existentă** | RC15.1 build 16 identificat pe macOS Intel; semnături verificate nativ și 859 intrări protejate nemodificate în timpul recuperării |
-| **Recuperarea surselor** | Două construcții native nesemnate cu 34 fișiere identice; publicarea surselor în pregătire. DMG-ul semnat nu a fost reprodus bit cu bit |
+| **[Surse RC15.1](src/rc15.1/)** | Cele două compilări inițiale au produs 34 de fișiere identice. Exportul public elimină date de identificare. [Compilare](src/rc15.1/build.py) · [Dependențe](src/rc15.1/dependencies/) · [Teste izolate](src/rc15.1/tests/offline.py). Reproducerea identică a DMG-ului rămâne deschisă. |
 | **TrueNAS Reader și retenție** | Observație read-only: curățare activă la 168 ore și PUSH/SYNC programat; propagarea efectivă a expirării nu a fost retestată |
 | **Alte platforme și destinații** | Apple Silicon, Windows/Linux și NAS generic nevalidate; backend local/extern și wizard universal neimplementate |
 

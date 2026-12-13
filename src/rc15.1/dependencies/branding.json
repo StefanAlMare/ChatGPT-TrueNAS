@@ -1,0 +1,9 @@
+[
+  {
+    "name": "pillow",
+    "version": "11.3.0",
+    "url": "https://files.pythonhosted.org/packages/73/f4/04905af42837292ed86cb1b1dabe03dce1edc008ef14c473c5c7e1443c5d/pillow-11.3.0-cp314-cp314-macosx_10_13_x86_64.whl",
+    "sha256": "d9da3df5f9ea2a89b81bb6087177fb1f4d1c7146d583a3fe5c672c0d94e55e12",
+    "license": "MIT-CMU"
+  }
+]
