@@ -1,7 +1,23 @@
-# ChatGPT-TrueNAS
-### ChatGPT Drop · aplicația macOS · proiect proprietar
+<div align="center">
 
-**Transmiți fișierele o singură dată. Datele complete rămân în stocarea ta. ChatGPT citește numai conținutul necesar.**
+# ChatGPT-TrueNAS
+### ChatGPT Drop
+
+**Trimite o singură dată. Păstrează controlul datelor. Analizează doar ce contează.**
+
+[Descarcă preview-ul RC15.1](https://github.com/StefanAlMare/ChatGPT-TrueNAS/releases/tag/v0.9.0-rc15.1) · [Instalare](docs/INSTALLATION.md) · [Dovezi și surse](docs/CLAIMS_AND_EVIDENCE.md) · [English](README.md)
+
+`macOS Intel preview` · `Reader read-only` · `Retenție 7 zile` · `Claude în dezvoltare`
+
+</div>
+
+---
+
+## O singură acțiune. Date în stocarea ta.
+
+Selectezi fișierele în Finder, alegi **Send to ChatGPT Drop**, apoi lipești mesajul verificat în asistentul AI. ChatGPT este fluxul existent; integrarea Claude urmărește aceeași experiență, fără modificarea acțiunii rapide sau deschiderea de porturi noi.
+
+**13 decembrie 2026:** titularul raportează funcționare foarte bună în scenariile încercate; identitatea buildului instalat și acoperirea completă a testelor nu sunt încă reconfirmate. Integrarea Claude Desktop/cloud este în dezvoltare, nu disponibilă ca funcție validată. [Stadiu și dovezi](docs/CLAIMS_AND_EVIDENCE.md).
 
 [English](README.md) · [De ce a apărut](docs/ORIGIN.md) · [Schemele traseelor](docs/ROUTES.md) · [Configurare](docs/SETUP.md) · [Handover Chat/Work](docs/HANDOVER.md) · [Istoric](HISTORY.md) · [Drepturi și securitate](docs/RIGHTS.md) · [Credite](docs/CREDITS.md)
 
@@ -85,7 +101,9 @@ DMG: **23,051,823 octeți** · SHA-256: `ddd457567e63320621f61475559e2434d043491
 
 [Ce s-a schimbat și de ce](releases/v0.9.0-rc15.1.md) · [Instalare](docs/INSTALLATION.md) · [Compatibilitate Python](docs/COMPATIBILITY.md) · [Stadiu detaliat](docs/STATUS.md) · [Identitatea release-ului](docs/RELEASE.md) · [Roadmap](docs/ROADMAP.md)
 
-## Gratuit de utilizat ≠ open-source
+## Gratuit în interes propriu · acord prealabil pentru uz comercial
+
+Sursele publicate explicit pentru reproducere pot fi inspectate, compilate și rulate în interes propriu, necomercial. Implementarea comercială sau integrarea într-un produs comercial necesită înștiințarea titularului și acordul său explicit, scris și prealabil. [Licență](LICENSE.md).
 
 **Oricine poate utiliza gratuit binarul oficial în scop personal, educațional ori alt scop necomercial. Utilizarea comercială/profesională necesită acord scris în prealabil.** Aceeași regulă se aplică redistribuirii, revânzării, găzduirii plătite, integrării OEM, derivatelor și reutilizării codului proprietar în alte produse. Repository-ul de dezvoltare rămâne privat; fișierele Python lizibile în DMG nu primesc licență de reutilizare. Licențele terțe și drepturile legale obligatorii sunt respectate.
 
@@ -93,7 +111,9 @@ Publicarea pe GitHub **nu transformă proiectul în open-source**. Materialele p
 
 [Licență și permisiuni](LICENSE.md) · [Niveluri de securitate/acceptare](docs/RIGHTS.md) · [Politică securitate](SECURITY.md) · [Componente terțe](THIRD_PARTY_NOTICES.md)
 
-## Credite
+## Echipa proiectului
+
+Claude (Anthropic) va fi creditat pentru contribuțiile efectiv integrate, dacă este cazul.
 
 **Inițiativă, conducerea proiectului și decizii de acceptare:** [@StefanAlMare](https://github.com/StefanAlMare). **Asistență la cercetare, dezvoltare și redactare:** ChatGPT (OpenAI), utilizat ca asistent AI sub conducerea titularului proiectului. Mențiunea nu înseamnă parteneriat, transfer de drepturi sau susținere oficială din partea OpenAI. [Credite detaliate](docs/CREDITS.md).
 
