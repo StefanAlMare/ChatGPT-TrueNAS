@@ -17,7 +17,7 @@
 
 Select files in Finder, choose **Send to ChatGPT Drop**, then paste the verified batch message into your AI assistant. ChatGPT is the existing workflow; Claude integration targets the same experience without changing the Quick Action or opening new ports.
 
-**December 13, 2026:** the owner reports excellent operation in tried scenarios; installed build identity and full test coverage have not yet been reconfirmed. Claude Desktop/cloud integration is in development, not a validated available feature. [Status and evidence](docs/CLAIMS_AND_EVIDENCE.md).
+**December 13, 2026:** the owner reports excellent operation in tried scenarios; the installed app, runtime components and Finder workflow were identified as RC15.1 build 16 during the native recovery audit. An unsigned source build and independent restore were demonstrated privately; full native acceptance and public source publication remain open. Claude Desktop/cloud integration is in development, not a validated available feature. [Status and evidence](docs/CLAIMS_AND_EVIDENCE.md).
 
 [Română](README.ro.md) · [Why we built it](docs/ORIGIN.md) · [Route diagrams](docs/ROUTES.md) · [Set up storage](docs/SETUP.md) · [Chat/Work handover](docs/HANDOVER.md) · [History](HISTORY.md) · [Rights and security](docs/RIGHTS.md) · [Credits](docs/CREDITS.md)
 
@@ -82,7 +82,7 @@ The three independently configured layers are **upload, content reading, and ret
 
 [TrueNAS setup](docs/SETUP.md) · [Ordinary NAS and local-drive roadmap](docs/SETUP.md) · [Exact handover protocol for new Chat and Work](docs/HANDOVER.md)
 
-## Current status · 10 October 2026
+## Current status · 14 December 2026
 
 **RC15.1 fixes startup after Update:** the GUI now uses the configured SMB account, consistently with the installer and Python engine. Startup verification distinguishes the app, helper and engine using fresh evidence for each launch. It never automatically creates an alternative `user` credential.
 
@@ -92,9 +92,10 @@ The three independently configured layers are **upload, content reading, and ret
 | **Signing and notarization** | Developer ID; Apple **Accepted** for app, installer and DMG; tickets stapled and validated; Gatekeeper accepts all three |
 | **Repair tests** | **20 isolated cases PASS:** 10 startup, 8 installation/rollback, 2 stale-evidence cases; fixture Keychain backend, no real SMB password |
 | **Python** | No Homebrew dependency; external standard **CPython 3.14** required. MacPorts **3.14.8 tested natively**; official Python/Homebrew discovery retained, without fresh native tests of those distributions |
-| **Still to validate** | Administrative Update on a real installation, reboot and full RC15.1 transfer; official Python/Homebrew, macOS 15 and other computers |
-| **Existing installation** | Not updated during this repair; configuration, journals, backups and Keychain preserved |
-| **TrueNAS Reader and retention** | Historical 8 October evidence: Reader working, 31 expired directories removed, Drive sync SUCCESS; not retested or modified for this release |
+| **Still to validate** | Clean signed installation/rollback, final launcher lifecycle, full real transfer, pre-promotion integrity verification, python.org/Homebrew, macOS 15 and other computers |
+| **Existing installation** | RC15.1 build 16 identified on Intel macOS; native signatures verified and 859 protected file/link entries unchanged during recovery |
+| **Source recovery** | Native unsigned builds reproduced 34 files identically; public source import pending. Signed DMG is not reproduced bit-for-bit |
+| **TrueNAS Reader and retention** | Read-only observation confirmed active 168-hour cleaner and scheduled PUSH/SYNC; live expiry propagation not newly tested |
 | **Other platforms and destinations** | Apple Silicon, Windows/Linux and generic NAS unvalidated; local/external backends and universal wizard unimplemented |
 
 DMG: **23,051,823 bytes** · SHA-256: `ddd457567e63320621f61475559e2434d0434918c250d0c50a410dfb3e948074`.
@@ -113,7 +114,7 @@ Publishing on GitHub **does not make the product open-source**. GitHub users can
 
 ## Project team
 
-Claude (Anthropic) will be credited for actual integrated contributions, if applicable.
+Project owner: @StefanAlMare. ChatGPT (OpenAI), AI-assisted project management and engineering. Codex (OpenAI), source recovery and native engineering assistance. Claude (Anthropic), credited for actual integrated contributions when accepted.
 
 **Initiative, product direction and acceptance decisions:** [@StefanAlMare](https://github.com/StefanAlMare). **Technical research, drafting and development assistance:** ChatGPT (OpenAI), used as an AI assistant under the project owner's direction. This credit does not imply an OpenAI partnership, copyright transfer or endorsement. See [credits](docs/CREDITS.md).
 

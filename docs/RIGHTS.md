@@ -9,6 +9,7 @@
 | --- | --- |
 | View/fork public project documentation | Allowed as part of GitHub's [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) |
 | Download and run the official preview for **personal, educational, research or other non-commercial purposes** | **Free** under the published license |
+| Inspect, compile and run source explicitly published for reproducibility | **Free for private non-commercial use**, subject to LICENSE.md §3a |
 | Use in an organization for production/business/revenue-generating activity | **Prior written permission required** |
 | Resell, bundle, repackage, redistribute, OEM/white-label, provide as a paid service | **Prior written permission required** |
 | Incorporate any original ChatGPT Drop Python/source code into another product or derive a competing program | **Prior written permission required**, except non-waivable statutory rights |
@@ -30,7 +31,8 @@ GitHub's terms allow public content to be viewed and forked **through the GitHub
 | --- | --- |
 | PUBLIC DOCS | Sanitized README, history, diagrams, instructions, license, checksums are allowed |
 | AUTHORIZED PRE-RELEASE BINARY | The exact verified, sanitized RC15.1 DMG may be attached to an explicit prerelease with license, known limits and checksums; **readable proprietary runtime source is intentionally disclosed as part of the artifact** |
-| PRIVATE DEVELOPMENT | Owner's authoritative repository, build recipes, private checkpoints, non-distributed modifications remain private |
+| AUTHORIZED REPRODUCIBILITY SOURCE | Sanitized source and build recipes explicitly designated for publication; personal compilation and non-commercial use under LICENSE.md, section 3a |
+| PRIVATE DEVELOPMENT | Internal lineage, private checkpoints, logs and non-distributed modifications remain private |
 | USER BATCH DATA | ZIPs, logs, personal snapshots stay in managed storage, not GitHub; retain only seven days in the reference live tree unless archived elsewhere |
 | SECRETS | SSH/SMB passwords, reusable VPN/Tailscale enrollment tokens, Apple signing private keys and API secrets must **never** be committed or bundled into any public asset |
 | THIRD-PARTY COMPONENTS | Retain upstream rights and license notices; the owner's restrictions must not purport to override them |

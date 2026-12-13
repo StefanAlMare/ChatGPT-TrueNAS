@@ -17,7 +17,7 @@
 
 Selectezi fișierele în Finder, alegi **Send to ChatGPT Drop**, apoi lipești mesajul verificat în asistentul AI. ChatGPT este fluxul existent; integrarea Claude urmărește aceeași experiență, fără modificarea acțiunii rapide sau deschiderea de porturi noi.
 
-**13 decembrie 2026:** titularul raportează funcționare foarte bună în scenariile încercate; identitatea buildului instalat și acoperirea completă a testelor nu sunt încă reconfirmate. Integrarea Claude Desktop/cloud este în dezvoltare, nu disponibilă ca funcție validată. [Stadiu și dovezi](docs/CLAIMS_AND_EVIDENCE.md).
+**13 decembrie 2026:** titularul raportează funcționare foarte bună în scenariile încercate; aplicația, componentele runtime și acțiunea Finder au fost identificate nativ ca RC15.1 build 16. Compilarea nesemnată și restaurarea independentă au fost demonstrate în privat; acceptanța completă și publicarea surselor rămân deschise. Integrarea Claude Desktop/cloud este în dezvoltare, nu disponibilă ca funcție validată. [Stadiu și dovezi](docs/CLAIMS_AND_EVIDENCE.md).
 
 [English](README.md) · [De ce a apărut](docs/ORIGIN.md) · [Schemele traseelor](docs/ROUTES.md) · [Configurare](docs/SETUP.md) · [Handover Chat/Work](docs/HANDOVER.md) · [Istoric](HISTORY.md) · [Drepturi și securitate](docs/RIGHTS.md) · [Credite](docs/CREDITS.md)
 
@@ -82,7 +82,7 @@ Cele trei niveluri configurate independent sunt **transferul, citirea și reten�
 
 [Configurare TrueNAS](docs/SETUP.md) · [NAS obișnuit / disc propriu](docs/SETUP.md) · [Protocol de predare către orice Chat sau Work](docs/HANDOVER.md)
 
-## Stadiul real · 10 octombrie 2026
+## Stadiul real · 14 decembrie 2026
 
 **RC15.1 corectează pornirea după Update:** interfața folosește acum contul SMB din configurație, la fel ca installerul și motorul Python. Verificarea urmărește separat aplicația, helperul și motorul, cu dovezi proaspete pentru fiecare lansare. Nu creează automat parola unui cont alternativ `user`.
 
@@ -92,9 +92,10 @@ Cele trei niveluri configurate independent sunt **transferul, citirea și reten�
 | **Semnare și notarizare** | Developer ID; Apple **Accepted** pentru aplicație, installer și DMG; ticket-uri atașate și validate; Gatekeeper acceptă toate trei |
 | **Teste de reparație** | **20 cazuri izolate PASS:** 10 de pornire, 8 de instalare/rollback, 2 pentru dovezi vechi; Keychain simulat, fără parola SMB reală |
 | **Python** | Fără dependență de Homebrew; CPython standard **3.14 extern** necesar. MacPorts **3.14.8 testat nativ**; detectarea Python oficial/Homebrew păstrată, fără teste native noi pe acestea |
-| **Ce rămâne de verificat** | Update administrativ pe o instalare reală, reboot, transfer complet cu RC15.1; Python oficial/Homebrew, macOS 15 și alte calculatoare |
-| **Instalația existentă** | Nu a fost actualizată în timpul reparației; configurația, jurnalele, backupurile și Keychain păstrate |
-| **TrueNAS Reader și retenție** | Dovezi istorice din 8 octombrie: Reader funcțional, 31 de directoare expirate eliminate, sincronizare Drive SUCCESS; nu au fost retestate sau modificate pentru acest release |
+| **Ce rămâne de verificat** | Instalare semnată separată și rollback, lifecycle pe launcherul final, transfer real complet, integritate înaintea promovării, python.org/Homebrew, macOS 15 și alte calculatoare |
+| **Instalația existentă** | RC15.1 build 16 identificat pe macOS Intel; semnături verificate nativ și 859 intrări protejate nemodificate în timpul recuperării |
+| **Recuperarea surselor** | Două construcții native nesemnate cu 34 fișiere identice; publicarea surselor în pregătire. DMG-ul semnat nu a fost reprodus bit cu bit |
+| **TrueNAS Reader și retenție** | Observație read-only: curățare activă la 168 ore și PUSH/SYNC programat; propagarea efectivă a expirării nu a fost retestată |
 | **Alte platforme și destinații** | Apple Silicon, Windows/Linux și NAS generic nevalidate; backend local/extern și wizard universal neimplementate |
 
 DMG: **23,051,823 octeți** · SHA-256: `ddd457567e63320621f61475559e2434d0434918c250d0c50a410dfb3e948074`.
@@ -113,7 +114,7 @@ Publicarea pe GitHub **nu transformă proiectul în open-source**. Materialele p
 
 ## Echipa proiectului
 
-Claude (Anthropic) va fi creditat pentru contribuțiile efectiv integrate, dacă este cazul.
+Proprietar: @StefanAlMare. ChatGPT (OpenAI), management și dezvoltare asistată AI. Codex (OpenAI), recuperare surse și inginerie nativă asistată. Claude (Anthropic), contribuții tehnice creditate după integrare și acceptanță.
 
 **Inițiativă, conducerea proiectului și decizii de acceptare:** [@StefanAlMare](https://github.com/StefanAlMare). **Asistență la cercetare, dezvoltare și redactare:** ChatGPT (OpenAI), utilizat ca asistent AI sub conducerea titularului proiectului. Mențiunea nu înseamnă parteneriat, transfer de drepturi sau susținere oficială din partea OpenAI. [Credite detaliate](docs/CREDITS.md).
 
